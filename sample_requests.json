@@ -1,0 +1,41 @@
+{
+  "domestic": {
+    "source_city": "Hyderabad",
+    "destination_city": "Vijayawada",
+    "packages": [
+      {
+        "quantity": 2,
+        "weight_kg": 8,
+        "length_cm": 60,
+        "width_cm": 40,
+        "height_cm": 30,
+        "article_type": "general"
+      }
+    ],
+    "goods_value": 50000,
+    "door_delivery": false,
+    "special_handling": 200,
+    "tax_rate": 18
+  },
+  "international": {
+    "origin_country": "India",
+    "destination_country": "USA",
+    "service_type": "express",
+    "packages": [
+      {
+        "quantity": 1,
+        "weight_kg": 8,
+        "length_cm": 60,
+        "width_cm": 40,
+        "height_cm": 35,
+        "article_type": "general"
+      }
+    ],
+    "goods_value": 50000,
+    "remote_area": false,
+    "customs_clearance": 750,
+    "duties_taxes": 0,
+    "insurance_rate": 0.5,
+    "tax_rate": 18
+  }
+}
